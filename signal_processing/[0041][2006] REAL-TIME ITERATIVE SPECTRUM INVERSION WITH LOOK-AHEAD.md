@@ -1,0 +1,8 @@
+# REAL-TIME ITERATIVE SPECTRUM INVERSION WITH LOOK-AHEAD
+
+**Citations:** 41  
+**Year:** 2006  
+**Topic:** signal_processing  
+**PDF:** [[[0041][2006] REAL-TIME ITERATIVE SPECTRUM INVERSION WITH LOOK-AHEAD.pdf]]
+
+---

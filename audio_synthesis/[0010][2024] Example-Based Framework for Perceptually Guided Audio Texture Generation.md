@@ -1,0 +1,257 @@
+# Example-Based Framework for Perceptually Guided Audio Texture Generation
+
+**Citations:** 10  
+**Year:** 2024  
+**Topic:** audio_synthesis  
+**PDF:** [[[0010][2024] Example-Based Framework for Perceptually Guided Audio Texture Generation.pdf]]
+
+---
+
+## Other Links
+
+- <http://arxiv.org/abs/0905.0402>
+- <http://arxiv.org/abs/0907.3997>
+- <http://arxiv.org/abs/0911.4655>
+- <http://arxiv.org/abs/1005.0335>
+- <http://arxiv.org/abs/1105.2919>
+- <http://arxiv.org/abs/1204.2790>
+- <http://arxiv.org/abs/1210.5431>
+- <http://arxiv.org/abs/1211.1862>
+- <http://arxiv.org/abs/1211.5007>
+- <http://arxiv.org/abs/1302.3968>
+- <http://arxiv.org/abs/1303.5949>
+- <http://arxiv.org/abs/1303.6608>
+- <http://arxiv.org/abs/1309.1896>
+- <http://arxiv.org/abs/1310.1163>
+- <http://arxiv.org/abs/1310.2704>
+- <http://arxiv.org/abs/1504.00861>
+- <http://arxiv.org/abs/1506.08453>
+- <http://arxiv.org/abs/1506.08951>
+- <http://arxiv.org/abs/1508.00295>
+- <http://arxiv.org/abs/1512.03638>
+- <http://arxiv.org/abs/1512.04048>
+- <http://arxiv.org/abs/1601.02092>
+- <http://arxiv.org/abs/1605.09649>
+- <http://arxiv.org/abs/1610.04528>
+- <http://arxiv.org/abs/1611.07920>
+- <http://arxiv.org/abs/1612.02963>
+- <http://arxiv.org/abs/1705.00141>
+- <http://arxiv.org/abs/1705.10088>
+- <http://arxiv.org/abs/1708.06918>
+- <http://arxiv.org/abs/1809.07416>
+- <http://arxiv.org/abs/1812.04457>
+- <http://arxiv.org/abs/1902.03044>
+- <http://arxiv.org/abs/1903.08126>
+- <http://arxiv.org/abs/1903.11976>
+- <http://arxiv.org/abs/1904.03947>
+- <http://arxiv.org/abs/1905.04113>
+- <http://arxiv.org/abs/1907.07583>
+- <http://arxiv.org/abs/1909.13054>
+- <http://arxiv.org/abs/2004.05204>
+- <http://arxiv.org/abs/2005.13419>
+- <http://arxiv.org/abs/2008.05993>
+- <http://arxiv.org/abs/2008.06894>
+- <http://arxiv.org/abs/2008.07145>
+- <http://arxiv.org/abs/2008.07190>
+- <http://arxiv.org/abs/2008.07295>
+- <http://arxiv.org/abs/2008.07340>
+- <http://arxiv.org/abs/2008.07389>
+- <http://arxiv.org/abs/2008.07516>
+- <http://arxiv.org/abs/2008.07782>
+- <http://arxiv.org/abs/2008.07833>
+- <http://arxiv.org/abs/2008.07959>
+- <http://arxiv.org/abs/2008.12838>
+- <http://arxiv.org/abs/2008.13027>
+- <http://arxiv.org/abs/2008.13463>
+- <http://arxiv.org/abs/2009.00025>
+- <http://arxiv.org/abs/2009.00026>
+- <http://arxiv.org/abs/2009.01182>
+- <http://arxiv.org/abs/2009.01980>
+- <http://arxiv.org/abs/2009.14538>
+- <http://arxiv.org/abs/2010.04045>
+- <http://arxiv.org/abs/2010.09395>
+- <http://arxiv.org/abs/2011.02542>
+- <http://arxiv.org/abs/2011.04980>
+- <http://arxiv.org/abs/2011.08656>
+- <http://arxiv.org/abs/2011.10922>
+- <http://arxiv.org/abs/2011.14517>
+- <http://arxiv.org/abs/2012.09813>
+- <http://arxiv.org/abs/2102.03704>
+- <http://arxiv.org/abs/2104.08469>
+- <http://arxiv.org/abs/2105.06605>
+- <http://arxiv.org/abs/2107.09275>
+- <http://arxiv.org/abs/2107.14784>
+- <http://arxiv.org/abs/2108.02387>
+- <http://arxiv.org/abs/2108.02673>
+- <http://arxiv.org/abs/2109.01038>
+- <http://arxiv.org/abs/2109.01056>
+- <http://arxiv.org/abs/2109.01333>
+- <http://arxiv.org/abs/2109.13057>
+- <http://arxiv.org/abs/2110.07484>
+- <http://arxiv.org/abs/2111.14360>
+- <http://arxiv.org/abs/2112.13203>
+- <http://arxiv.org/abs/2202.00508>
+- <http://arxiv.org/abs/2202.04045>
+- <http://arxiv.org/abs/2202.11973>
+- <http://arxiv.org/abs/2204.02649>
+- <http://arxiv.org/abs/2204.08716>
+- <http://arxiv.org/abs/2206.15233>
+- <http://arxiv.org/abs/2207.02577>
+- <http://arxiv.org/abs/2207.02813>
+- <http://arxiv.org/abs/2207.03930>
+- <http://arxiv.org/abs/2208.03883>
+- <http://arxiv.org/abs/2208.10196>
+- <http://arxiv.org/abs/2208.12796>
+- <http://arxiv.org/abs/2209.06062>
+- <http://arxiv.org/abs/2210.04841>
+- <http://arxiv.org/abs/2210.06215>
+- <http://arxiv.org/abs/2211.01302>
+- <http://arxiv.org/abs/2211.01711>
+- <http://arxiv.org/abs/2212.02716>
+- <http://arxiv.org/abs/2212.02717>
+- <http://arxiv.org/abs/2212.03018>
+- <http://arxiv.org/abs/2212.08447>
+- <http://arxiv.org/abs/2212.12001>
+- <http://arxiv.org/abs/2302.01167>
+- <http://arxiv.org/abs/2302.01718>
+- <http://arxiv.org/abs/2302.13017>
+- <http://arxiv.org/abs/2305.09436>
+- <http://arxiv.org/abs/2305.11682>
+- <http://arxiv.org/abs/2305.14430>
+- <http://arxiv.org/abs/2305.15787>
+- <http://arxiv.org/abs/2306.12406>
+- <http://arxiv.org/abs/2307.04092>
+- <http://arxiv.org/abs/2307.04168>
+- <http://arxiv.org/abs/2308.12424>
+- <http://arxiv.org/abs/2308.14148>
+- <http://arxiv.org/abs/2309.01502>
+- <http://arxiv.org/abs/2310.15965>
+- <http://arxiv.org/abs/hep-ex/0309032>
+- <http://arxiv.org/abs/hep-ex/0402025>
+- <http://arxiv.org/abs/hep-lat/0605009>
+- <http://arxiv.org/abs/hep-ph/0411299>
+- <http://arxiv.org/abs/hep-ph/0604271>
+- <http://arxiv.org/abs/hep-ph/0612179>
+- <http://arxiv.org/abs/hep-ph/9310247>
+- <http://arxiv.org/abs/nucl-th/0005049>
+- <http://dx.doi.org/ 10.1007/JHEP04(2022)046>
+- <http://dx.doi.org/ 10.1007/JHEP06(2021)035>
+- <http://dx.doi.org/ 10.1016/j.physletb.2016.01.040>
+- <http://dx.doi.org/ 10.1016/j.physletb.2016.10.008>
+- <http://dx.doi.org/ 10.1016/j.physletb.2022.137219>
+- <http://dx.doi.org/ 10.1016/j.physrep.2016.05.004>
+- <http://dx.doi.org/ 10.1016/j.physrep.2020.05.001>
+- <http://dx.doi.org/ 10.1016/j.physrep.2023.04.003>
+- <http://dx.doi.org/ 10.1016/j.ppnp.2019.04.003>
+- <http://dx.doi.org/ 10.1016/j.scib.2021.06.026>
+- <http://dx.doi.org/ 10.1038/s41467-022-30206-w>
+- <http://dx.doi.org/ 10.1038/s41567-022-01614-y>
+- <http://dx.doi.org/ 10.1088/0256-307X/37/10/101201>
+- <http://dx.doi.org/ 10.1088/1361-6633/aca3b6>
+- <http://dx.doi.org/ 10.1088/1674-1137/36/3/002>
+- <http://dx.doi.org/ 10.1088/1674-1137/abcfaa>
+- <http://dx.doi.org/ 10.1103/PhysRevC.93.024917>
+- <http://dx.doi.org/ 10.1103/PhysRevD.100.014031>
+- <http://dx.doi.org/ 10.1103/PhysRevD.102.092005>
+- <http://dx.doi.org/ 10.1103/PhysRevD.102.112003>
+- <http://dx.doi.org/ 10.1103/PhysRevD.104.094003>
+- <http://dx.doi.org/ 10.1103/PhysRevD.104.L051502>
+- <http://dx.doi.org/ 10.1103/PhysRevD.105.096022>
+- <http://dx.doi.org/ 10.1103/PhysRevD.105.112011>
+- <http://dx.doi.org/ 10.1103/PhysRevD.106.054008>
+- <http://dx.doi.org/ 10.1103/PhysRevD.106.096023>
+- <http://dx.doi.org/ 10.1103/PhysRevD.106.L111501>
+- <http://dx.doi.org/ 10.1103/PhysRevD.107.096020>
+- <http://dx.doi.org/ 10.1103/PhysRevD.108.012017>
+- <http://dx.doi.org/ 10.1103/PhysRevD.88.114008>
+- <http://dx.doi.org/ 10.1103/PhysRevD.92.034028>
+- <http://dx.doi.org/ 10.1103/PhysRevD.95.114005>
+- <http://dx.doi.org/ 10.1103/PhysRevD.99.014027>
+- <http://dx.doi.org/ 10.1103/PhysRevLett.122.222001>
+- <http://dx.doi.org/ 10.1103/PhysRevLett.125.242001>
+- <http://dx.doi.org/ 10.1103/PhysRevLett.131.041902>
+- <http://dx.doi.org/ 10.1103/PhysRevLett.91.262001>
+- <http://dx.doi.org/ 10.1103/RevModPhys.90.015004>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-015-3753-6>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-016-3946-7>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-018-6447-z>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-020-08597-1>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-020-08762-6>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-020-8058-8>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-021-08857-8>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-021-08978-0>
+- <http://dx.doi.org/ 10.1140/epjc/s10052-022-10540-5>
+- <http://dx.doi.org/10.1007/BF01413192>
+- <http://dx.doi.org/10.1007/JHEP04(2013)154>
+- <http://dx.doi.org/10.1007/JHEP11(2019)108>
+- <http://dx.doi.org/10.1007/s00601-017-1272-8>
+- <http://dx.doi.org/10.1007/s006010050028>
+- <http://dx.doi.org/10.1007/s11467-022-1247-1>
+- <http://dx.doi.org/10.1016/0370-1573(82)90014-X>
+- <http://dx.doi.org/10.1016/0550-3213(84)90231-1>
+- <http://dx.doi.org/10.1016/S0375-9474(00)00362-6>
+- <http://dx.doi.org/10.1016/j.nuclphysa.2020.122113>
+- <http://dx.doi.org/10.1016/j.physletb.2016.02.025>
+- <http://dx.doi.org/10.1016/j.physletb.2020.136057>
+- <http://dx.doi.org/10.1016/j.physletb.2022.137290>
+- <http://dx.doi.org/10.1016/j.physletb.2022.137364>
+- <http://dx.doi.org/10.1016/j.physletb.2023.137987>
+- <http://dx.doi.org/10.1016/j.physrep.2011.02.001>
+- <http://dx.doi.org/10.1016/j.physrep.2016.11.002>
+- <http://dx.doi.org/10.1016/j.ppnp.2016.11.003>
+- <http://dx.doi.org/10.1016/j.scib.2021.03.016>
+- <http://dx.doi.org/10.1088/0954-3899/31/5/017>
+- <http://dx.doi.org/10.1088/1361-6471/ac0b31>
+- <http://dx.doi.org/10.1088/1572-9494/ac27a2>
+- <http://dx.doi.org/10.1088/1674-1137/abeda8>
+- <http://dx.doi.org/10.1088/1674-1137/ac0ba4>
+- <http://dx.doi.org/10.1093/ptep/ptac097>
+- <http://dx.doi.org/10.1093/ptep/ptu043>
+- <http://dx.doi.org/10.1103/PhysRev.134.B1307>
+- <http://dx.doi.org/10.1103/PhysRevC.81.054314>
+- <http://dx.doi.org/10.1103/PhysRevD.100.032005>
+- <http://dx.doi.org/10.1103/PhysRevD.102.074021>
+- <http://dx.doi.org/10.1103/PhysRevD.102.091502>
+- <http://dx.doi.org/10.1103/PhysRevD.102.094016>
+- <http://dx.doi.org/10.1103/PhysRevD.102.111502>
+- <http://dx.doi.org/10.1103/PhysRevD.102.114019>
+- <http://dx.doi.org/10.1103/PhysRevD.103.034004>
+- <http://dx.doi.org/10.1103/PhysRevD.103.054019>
+- <http://dx.doi.org/10.1103/PhysRevD.103.114013>
+- <http://dx.doi.org/10.1103/PhysRevD.103.L021501>
+- <http://dx.doi.org/10.1103/PhysRevD.105.096004>
+- <http://dx.doi.org/10.1103/PhysRevD.106.114032>
+- <http://dx.doi.org/10.1103/PhysRevD.107.014005>
+- <http://dx.doi.org/10.1103/PhysRevD.107.034018>
+- <http://dx.doi.org/10.1103/PhysRevD.107.056015>
+- <http://dx.doi.org/10.1103/PhysRevD.107.094002>
+- <http://dx.doi.org/10.1103/PhysRevD.107.094019>
+- <http://dx.doi.org/10.1103/PhysRevD.74.014013>
+- <http://dx.doi.org/10.1103/PhysRevD.74.034504>
+- <http://dx.doi.org/10.1103/PhysRevD.76.074016>
+- <http://dx.doi.org/10.1103/PhysRevD.80.014003>
+- <http://dx.doi.org/10.1103/PhysRevD.81.054023>
+- <http://dx.doi.org/10.1103/PhysRevD.82.014010>
+- <http://dx.doi.org/10.1103/PhysRevD.86.056004>
+- <http://dx.doi.org/10.1103/PhysRevD.87.076006>
+- <http://dx.doi.org/10.1103/PhysRevD.88.054007>
+- <http://dx.doi.org/10.1103/PhysRevD.99.036007>
+- <http://dx.doi.org/10.1103/PhysRevD.99.094018>
+- <http://dx.doi.org/10.1103/PhysRevLett.110.252001>
+- <http://dx.doi.org/10.1103/PhysRevLett.111.242001>
+- <http://dx.doi.org/10.1103/PhysRevLett.112.022001>
+- <http://dx.doi.org/10.1103/PhysRevLett.126.152001>
+- <http://dx.doi.org/10.1103/PhysRevLett.93.041801>
+- <http://dx.doi.org/10.1140/epja/i2013-13052-5>
+- <http://dx.doi.org/10.1140/epjc/s10052-020-08516-4>
+- <http://dx.doi.org/10.1140/epjc/s10052-020-08754-6>
+- <http://dx.doi.org/10.1140/epjc/s10052-021-09603-w>
+- <http://dx.doi.org/10.1140/epjc/s10052-022-10396-9>
+- <http://dx.doi.org/10.1140/epjc/s10052-022-10948-z>
+- <http://dx.doi.org/10.1140/epjc/s10052-022-10995-6>
+- <http://dx.doi.org/10.1142/S0217751X20501870>
+- <http://dx.doi.org/10.1142/S0217751X23500562>
+- <https://orcid.org/0000-0001-9791-7138>
+- <https://orcid.org/0000-0002-1435-6564>
+- <https://orcid.org/0000-0002-4055-6906>
+- <https://orcid.org/0000-0003-0985-2958>
